@@ -1,28 +1,28 @@
 {
-  "version": "2.5.0",
-  "tag": "v2.5.0",
+  "version": "2.6.0",
+  "tag": "v2.6.0",
   "systems": {
     "aarch64-darwin": {
-      "url": "https://github.com/ctxrs/ctx/releases/download/v2.5.0/ctx-macos-arm64",
-      "hash": "sha256-+0VSug66Y9pfFSbNJ7xJ28ZHXAgcgyyFcePSmBTjRAE=",
+      "url": "https://github.com/ctxrs/ctx/releases/download/v2.6.0/ctx-macos-arm64",
+      "hash": "sha256-foLzqSTkqudNMZXuOBPMu+IT0aSLCfT7kjMtgwwRMl0=",
       "assetName": "ctx-macos-arm64",
       "binaryName": "ctx"
     },
     "x86_64-darwin": {
-      "url": "https://github.com/ctxrs/ctx/releases/download/v2.5.0/ctx-macos-x64",
-      "hash": "sha256-gAOdjM+omZswTlvSs2fxGOU7S0M62JSjqrgMrcA3Qm0=",
+      "url": "https://github.com/ctxrs/ctx/releases/download/v2.6.0/ctx-macos-x64",
+      "hash": "sha256-JtmgZB4d6a++7OyKYpt6WmK6c0dD7ZH8WCmKqFbgyM4=",
       "assetName": "ctx-macos-x64",
       "binaryName": "ctx"
     },
     "aarch64-linux": {
-      "url": "https://github.com/ctxrs/ctx/releases/download/v2.5.0/ctx-linux-aarch64",
-      "hash": "sha256-maiARRnzP7NiIGf24sPkkqi9mVHS/O7bpoPanSWscwc=",
+      "url": "https://github.com/ctxrs/ctx/releases/download/v2.6.0/ctx-linux-aarch64",
+      "hash": "sha256-CwtEmzD4xz9IHFR92c91rHriyrYfrgt0T8M8xk4p8Hs=",
       "assetName": "ctx-linux-aarch64",
       "binaryName": "ctx"
     },
     "x86_64-linux": {
-      "url": "https://github.com/ctxrs/ctx/releases/download/v2.5.0/ctx-linux-x64",
-      "hash": "sha256-uKI4htmct9Tpht3W6JZCI440639k+jmleqhwq6FpoLA=",
+      "url": "https://github.com/ctxrs/ctx/releases/download/v2.6.0/ctx-linux-x64",
+      "hash": "sha256-z37wbqViqFBHKZI24loVJJ/euD4Lhjq+M4rEsX9/feA=",
       "assetName": "ctx-linux-x64",
       "binaryName": "ctx"
     }
